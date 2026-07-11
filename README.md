@@ -189,7 +189,7 @@ open_to:
 - 💻 **GitHub:** [github.com/ChitrangiS](https://github.com/ChitrangiS)
 - 📱 **Phone:** +91 7751843669
 - 💼 **LinkedIn:** [linkedin.com/in/your-linkedin-handle](https://linkedin.com/in/your-linkedin-handle)
-- 🌐 **Portfolio:** [your-portfolio.vercel.app](https://your-portfolio.vercel.app)
+- 🌐 **Portfolio:**[https://portfolio-eight-chi-mfu1vzb2bw.vercel.app/](https://portfolio-eight-chi-mfu1vzb2bw.vercel.app/)
 
 ---
 
