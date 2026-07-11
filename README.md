@@ -11,7 +11,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Chitrangi_Samal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-linkedin-handle)
 [![GitHub](https://img.shields.io/badge/GitHub-ChitrangiS-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ChitrangiS)
 [![Email](https://img.shields.io/badge/Email-samalchitrangi%40gmail.com-A78BFA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samalchitrangi@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)]([https://your-portfolio.vercel.app](https://portfolio-eight-chi-mfu1vzb2bw.vercel.app/)
+[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-Visit-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-eight-chi-mfu1vzb2bw.vercel.app/)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ChitrangiS&color=a78bfa&style=for-the-badge&label=PROFILE+VIEWS)
 
