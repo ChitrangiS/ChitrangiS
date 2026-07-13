@@ -19,17 +19,17 @@
 
 ---
 
-## 🧠 About Me
+##  About Me
 
 I'm a **B.Tech CSE (AI & Machine Learning)** student at **VIT Bhopal University**, focused on building production-grade software rather than just experimenting with tutorials. My work sits at the intersection of **AI/ML** and **full-stack engineering** — I design and ship RAG pipelines, LLM-backed applications, and scalable full-stack systems end to end.
 
-- 🤖 **AI & Machine Learning** enthusiast — RAG pipelines, LLMs, and vector databases
-- 🛠️ **Full Stack Developer** — React/Next.js, FastAPI, and PostgreSQL
-- ⚙️ **Backend Engineering** learner
-- 📐 Consistent **Data Structures & Algorithms** practitioner
-- 🌱 **Open Source Contributor**
-- 🎯 Interested in **Software Engineering, AI/ML, and Product Development**
-- 📬 **Open to internships**
+-  **AI & Machine Learning** enthusiast — RAG pipelines, LLMs, and vector databases
+-  **Full Stack Developer** — React/Next.js, FastAPI, and PostgreSQL
+-  **Backend Engineering** learner
+-  Consistent **Data Structures & Algorithms** practitioner
+-  **Open Source Contributor**
+-  Interested in **Software Engineering, AI/ML, and Product Development**
+-  **Open to internships**
 
 ### 🎯 Open To
 
