@@ -1,200 +1,131 @@
-<div align="center">
+<h1 align="center">Chitrangi Samal</h1>
 
-# Hi, I'm Chitrangi Samal 👋
+<p align="center">
+  Computer Science and Engineering (AI &amp; ML) student at VIT Bhopal University<br>
+  Software engineering, backend development, and applied AI
+</p>
 
-### AI/ML Engineer in Training · Full Stack Developer · CSE (AI & ML) @ VIT Bhopal
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+AI-powered+applications;RAG+%7C+LLMs+%7C+Full+Stack+Development;Open+to+SDE+%2F+AI-ML+%2F+Full+Stack+Internships" alt="Typing SVG" />
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Chitrangi_Samal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-linkedin-handle)
-[![GitHub](https://img.shields.io/badge/GitHub-ChitrangiS-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ChitrangiS)
-[![Email](https://img.shields.io/badge/Email-samalchitrangi%40gmail.com-A78BFA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samalchitrangi@gmail.com)
-[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-Visit-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-eight-chi-mfu1vzb2bw.vercel.app/)
-
-![Profile Views](https://komarev.com/ghpvc/?username=ChitrangiS&color=a78bfa&style=for-the-badge&label=PROFILE+VIEWS)
-
-</div>
+<p align="center">
+  <a href="https://portfolio-eight-chi-mfu1vzb2bw.vercel.app/">Portfolio</a> &nbsp;|&nbsp;
+  <a href="https://linkedin.com/in/chitrangi-samal">LinkedIn</a> &nbsp;|&nbsp;
+  <a href="mailto:samalchitrangi@gmail.com">Email</a> &nbsp;|&nbsp;
+  <a href="https://drive.google.com/file/d/144TKcXEoeQ3gM8QlQ0qx_dMbWPEUEqIf/view?usp=drive_link">Resume</a> &nbsp;|&nbsp;
+  <a href="https://leetcode.com/u/FWjoGbKd0d/">LeetCode</a>
+</p>
 
 ---
 
-##  About Me
+## About
 
-I'm a **B.Tech CSE (AI & Machine Learning)** student at **VIT Bhopal University**, focused on building production-grade software rather than just experimenting with tutorials. My work sits at the intersection of **AI/ML** and **full-stack engineering** — I design and ship RAG pipelines, LLM-backed applications, and scalable full-stack systems end to end.
+B.Tech student in Computer Science and Engineering (AI & ML) at VIT Bhopal University, graduating in 2027, with a CGPA of 8.8/10. I build and deploy working software, from REST backends and React frontends to retrieval-based and machine learning applications.
 
--  **AI & Machine Learning** enthusiast — RAG pipelines, LLMs, and vector databases
--  **Full Stack Developer** — React/Next.js, FastAPI, and PostgreSQL
--  **Backend Engineering** learner
--  Consistent **Data Structures & Algorithms** practitioner
--  **Open Source Contributor**
--  Interested in **Software Engineering, AI/ML, and Product Development**
--  **Open to internships**
-
-### 🎯 Open To
-
-| Opportunity | Status |
-|---|---|
-| Software Engineering Internships | ✅ Open |
-| AI/ML Internships | ✅ Open |
-| Full Stack Development Roles | ✅ Open |
-| Open Source Collaboration | ✅ Open |
+My main tools are Python, C++, JavaScript, and TypeScript, with FastAPI, React, PostgreSQL, and LLM-based applications on the project side. I am looking for roles in software development, backend engineering, full-stack development, and AI/ML engineering.
 
 ---
 
-## 🧰 Tech Stack
+## Featured Projects
 
-**Languages**
-![Python](https://skillicons.dev/icons?i=python) ![JavaScript](https://skillicons.dev/icons?i=javascript) ![TypeScript](https://skillicons.dev/icons?i=typescript) ![C++](https://skillicons.dev/icons?i=cpp) ![C](https://skillicons.dev/icons?i=c)
+### DocTalk
+AI-powered PDF question-answering application using Retrieval-Augmented Generation (RAG).
 
-**Frontend**
-![React](https://skillicons.dev/icons?i=react) ![Next.js](https://skillicons.dev/icons?i=nextjs) ![Tailwind CSS](https://skillicons.dev/icons?i=tailwind) ![HTML5](https://skillicons.dev/icons?i=html) ![CSS3](https://skillicons.dev/icons?i=css)
+**Stack:** Next.js, React, TypeScript, Tailwind CSS, FastAPI, Python, Groq (Llama 3.1), BGE embeddings, ChromaDB
 
-**Backend**
-![FastAPI](https://skillicons.dev/icons?i=fastapi) ![Node.js](https://skillicons.dev/icons?i=nodejs) ![Express](https://skillicons.dev/icons?i=express) ![Flask](https://skillicons.dev/icons?i=flask)
+- PDF document processing and semantic retrieval
+- Context-grounded question answering
+- Streaming LLM responses and conversational interactions
 
-**Databases**
-![PostgreSQL](https://skillicons.dev/icons?i=postgres) ![MongoDB](https://skillicons.dev/icons?i=mongodb) ![Redis](https://skillicons.dev/icons?i=redis) ![SQLite](https://skillicons.dev/icons?i=sqlite)
+[Source code](https://github.com/ChitrangiS/DocTalk)
 
-**AI/ML**
-![PyTorch](https://skillicons.dev/icons?i=pytorch) ![TensorFlow](https://skillicons.dev/icons?i=tensorflow) ![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+### NetBalance
+Full-stack expense-sharing application inspired by Splitwise.
 
-**Tools**
-![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github) ![Docker](https://skillicons.dev/icons?i=docker) ![Postman](https://skillicons.dev/icons?i=postman) ![VSCode](https://skillicons.dev/icons?i=vscode)
+**Stack:** FastAPI, Python, React, TypeScript, PostgreSQL, SQLAlchemy, Docker
 
-**Cloud**
-![AWS](https://skillicons.dev/icons?i=aws) ![Vercel](https://skillicons.dev/icons?i=vercel) ![GCP](https://skillicons.dev/icons?i=gcp)
+- Group expense management with equal and unequal splitting
+- JWT-based authentication
+- Optimized debt settlement algorithm
 
----
+[Source code](https://github.com/ChitrangiS/NetBalance)
 
-## 🚀 Featured Projects
+### OpsAssist
+Machine learning application for IT ticket classification and prioritization.
 
-### 🔹 DocTalk — AI-Powered PDF Chat Application
-A full-stack Retrieval-Augmented Generation (RAG) application that lets users upload PDF documents and ask natural language questions, receiving accurate, source-grounded answers instead of manually searching hundreds of pages.
-- **Tech:** Next.js 14, React, TypeScript, Tailwind CSS, FastAPI, Python, Groq (Llama 3.1), BAAI/BGE Embeddings, ChromaDB
-- **Key Features:** Semantic search over document embeddings, real-time streaming responses, context-aware multi-turn conversations, hallucination-reduced retrieval-grounded answers
-- **Repository:** [github.com/ChitrangiS/DocTalk](https://github.com/ChitrangiS/DocTalk)
+**Stack:** Python, Streamlit, Scikit-learn, TF-IDF, SHAP
 
-### 🔹 NetBalance — Expense Sharing Platform
-A production-ready, Splitwise-inspired expense sharing platform with group management, expense tracking, and optimized debt settlement.
-- **Tech:** FastAPI, PostgreSQL, SQLAlchemy, React, TypeScript, Docker
-- **Key Features:** JWT-based authentication, group management, expense tracking, optimized debt settlement algorithm
-- **Repository:** [github.com/ChitrangiS/NetBalance](https://github.com/ChitrangiS/NetBalance)
+- Automated IT ticket category classification
+- Ticket priority prediction
+- Model evaluation and explainability
 
-<details>
-<summary>🔹 DevBoard — Real-Time Kanban Board</summary>
+[Live application](https://opsassistnew.streamlit.app/) &nbsp;|&nbsp; [Source code](https://github.com/ChitrangiS/OpsAssist)
 
-<br/>
+### ResumeIQ
+AI-powered resume analysis and job-matching application.
 
-Collaborative project management tool with live updates across multiple users.
-- **Tech:** React, Node.js, Express, WebSockets, Redis, PostgreSQL
-- **Key Features:** Real-time drag-and-drop sync, Redis pub/sub for live updates, JWT-based auth with refresh token rotation, role-based access control
-- **Repository:** Coming Soon
+**Stack:** React, Node.js, Express, MongoDB, LLM integration
 
-</details>
+- Resume parsing and analysis
+- Job description matching
+- AI-assisted resume insights
 
----
+[Live application](https://resumeiq-omega-flame.vercel.app/) &nbsp;|&nbsp; [Source code](https://github.com/ChitrangiS/smart-resume-analyzer)
 
-## 💼 Experience
+### VoiceGuard
+Python framework for detecting policy violations in AI voice-agent conversation transcripts. It is a text-transcript prototype, not a real-time voice system.
 
-**AI/ML & Full Stack Developer (Personal Projects)**
-*Independent*
-- Designed and built end-to-end RAG pipelines integrating LLM APIs with vector databases
-- Developed responsive, production-ready full stack applications using Next.js and FastAPI
-- Practiced DSA consistently to strengthen problem-solving and interview readiness
+**Stack:** Python, FastAPI, SQLite, Scikit-learn, Pydantic, Docker, Pytest, Hypothesis
 
-**Open Source Contributions**
-- Contributed to open-source repositories on GitHub
+- Layered detection: YAML-configured policy rules combined with TF-IDF and Logistic Regression models
+- Idempotent ingestion, background workers with leases and fencing tokens, and hash-chained audit logs
+- Evidence-backed compliance decisions with documented evaluation methodology and limitations
+
+[Source code](https://github.com/ChitrangiS/VoiceGuard)
 
 ---
 
-## 🏆 Achievements
+## Experience
 
-| Achievement | Description |
-|---|---|
-| Open Source Contributor | Contributed to open-source repositories on GitHub |
-| Consistent DSA Practice | Regular practice across DSA platforms to build interview readiness |
-| AI & ML Projects | Built and shipped production-style RAG and AI-powered applications |
-| Full Stack Development Projects | Designed and deployed full-stack web applications end to end |
+**AI/ML R&D Intern, Prodigal AI**
+June 2026 – October 2026
 
----
-
-## 📜 Certifications
-
-*(To be updated)*
+- Developed Python components for LLM-based applications and integrated them through APIs
+- Preprocessed and prepared data used in model experimentation
+- Evaluated prompts and validated model outputs for correctness and consistency
 
 ---
 
-## 💻 Coding Profiles
+## Technical Skills
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-Coming_Soon-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)]()
-[![CodeChef](https://img.shields.io/badge/CodeChef-Coming_Soon-5B4638?style=for-the-badge&logo=codechef&logoColor=white)]()
-[![GeeksforGeeks](https://img.shields.io/badge/GFG-Coming_Soon-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)]()
-[![HackerRank](https://img.shields.io/badge/HackerRank-Coming_Soon-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)]()
-[![Codeforces](https://img.shields.io/badge/Codeforces-Coming_Soon-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)]()
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=ChitrangiS&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" alt="GitHub Stats" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ChitrangiS&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub Streak" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChitrangiS&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" alt="Top Languages" width="48%" />
-
-</div>
+**Languages:** Python, C++, JavaScript, TypeScript, C
+**Frontend:** React, Next.js, HTML, CSS, Tailwind CSS
+**Backend:** FastAPI, Node.js, Express, Flask, REST APIs
+**Databases:** PostgreSQL, MongoDB, Redis, SQLite
+**AI/ML:** Machine Learning, Scikit-learn, PyTorch, TensorFlow, RAG, LLM Integration, Vector Databases, Embeddings, LangChain
+**Developer Tools:** Git, GitHub, Docker, Postman, VS Code
+**Cloud and Deployment:** AWS, Vercel, Streamlit, GCP
 
 ---
 
-## 📈 Contribution Graph
+## GitHub Statistics
 
-<div align="center">
+<p align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=ChitrangiS&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=8b5cf6&icon_color=8b5cf6&hide=contribs" alt="GitHub stats" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChitrangiS&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=8b5cf6" alt="Most used languages" />
+</p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ChitrangiS&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=A78BFA&line=A78BFA&point=C9D1D9" alt="Contribution Graph" width="95%" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=ChitrangiS&theme=github-dark-blue&hide_border=true&background=0d1117&ring=8b5cf6&fire=8b5cf6&currStreakLabel=c9d1d9" alt="GitHub streak" />
+</p>
 
-</div>
-
----
-
-## 🔭 Current Focus
-
-```yaml
-learning:
-  - Data Structures & Algorithms
-  - Backend Development
-  - System Design
-  - Machine Learning
-
-building:
-  - AI-powered applications (RAG, LLM integrations)
-  - Full stack web applications
-
-exploring:
-  - Cloud Computing
-  - Open Source Contribution
-
-open_to:
-  - Software Engineering Internship
-  - AI/ML Internship
-  - Full Stack Development Internship
-```
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ChitrangiS&theme=github-compact&bg_color=0d1117&color=8b5cf6&line=8b5cf6&point=c9d1d9&hide_border=true&area=true" alt="Contribution activity graph" />
+</p>
 
 ---
 
-## 📫 Connect With Me
+## Contact
 
-- 📧 **Email:** [samalchitrangi@gmail.com](mailto:samalchitrangi@gmail.com)
-- 💻 **GitHub:** [github.com/ChitrangiS](https://github.com/ChitrangiS)
-- 📱 **Phone:** +91 7751843669
-- 💼 **LinkedIn:** [linkedin.com/in/your-linkedin-handle](https://linkedin.com/in/your-linkedin-handle)
-- 🌐 **Portfolio:**[https://portfolio-eight-chi-mfu1vzb2bw.vercel.app/](https://portfolio-eight-chi-mfu1vzb2bw.vercel.app/)
-
----
-
-<div align="center">
-
-*"Always learning, always building."*
-
-</div>
+- Email: [samalchitrangi@gmail.com](mailto:samalchitrangi@gmail.com)
+- LinkedIn: [linkedin.com/in/chitrangi-samal](https://linkedin.com/in/chitrangi-samal)
+- GitHub: [github.com/ChitrangiS](https://github.com/ChitrangiS)
+- Portfolio: [portfolio-eight-chi-mfu1vzb2bw.vercel.app](https://portfolio-eight-chi-mfu1vzb2bw.vercel.app/)
+- Resume: [View on Google Drive](https://drive.google.com/file/d/144TKcXEoeQ3gM8QlQ0qx_dMbWPEUEqIf/view?usp=drive_link)
