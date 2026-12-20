@@ -5,7 +5,9 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=3000&amp;pause=1200&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=720&amp;height=40&amp;lines=B.Tech+CSE+(AI+%26+ML)+%7C+VIT+Bhopal+University;Backend+and+Full+Stack+Development;Applied+AI+and+LLM+Applications;Python+%7C+FastAPI+%7C+React+%7C+PostgreSQL" alt="Rotating description" />
 
 <p>
-  <a href="[https://linkedin.com/in/chitrangi-samal](https://www.linkedin.com/in/chitrangi-samal-51667b28b/)"><img src="https://img.shields.io/badge/LinkedIn-1f1b3a?style=flat-square" alt="LinkedIn" /></a>
+ <a href="https://www.linkedin.com/in/chitrangi-samal-51667b28b/">
+  <img src="https://img.shields.io/badge/LinkedIn-1f1b3a?style=flat-square" alt="LinkedIn" />
+</a>
   <a href="https://github.com/ChitrangiS"><img src="https://img.shields.io/badge/GitHub-1f1b3a?style=flat-square" alt="GitHub" /></a>
   <a href="https://portfolio-eight-chi-mfu1vzb2bw.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1f1b3a?style=flat-square" alt="Portfolio" /></a>
   <a href="https://drive.google.com/file/d/144TKcXEoeQ3gM8QlQ0qx_dMbWPEUEqIf/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-1f1b3a?style=flat-square" alt="Resume" /></a>
